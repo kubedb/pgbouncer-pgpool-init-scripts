@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-export PGPASSWORD="qrDy;GnX4QsKQ0UL"
+export PGPASSWORD="j9YL87VFL_no52Pa"
 
 TABLE_NAME="${TABLE_NAME:-my_table}"
 PG_USER="${PG_USER:-postgres}"
